@@ -1,0 +1,50 @@
+<php
+include "include/conecta.php";
+?>
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- aqui se manda a llamar el bootstrap  -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/stilos.css">
+
+    <title>prueba 2 || DIEGO GUZMAN SANTOS </title>
+</head>
+
+<body>
+<div class="row">
+    <!-- imagenes del aticulo  -->
+    <div class="container col-6 border shadow p-2" >
+        <img src="img/cleto.webp" class="rounded float-start" alt="...">
+        <img src="img/winning.jpg" class="rounded float-end" alt="...">
+    </div>
+    
+
+    <div class="text-center">
+        <h4>tu  cual prefieres cleto reyes o winning deja tu por que</h4>
+    </div>
+
+
+    <!-- aqui se inicia el formulario -->
+    <div class="container col-12 p-5 mt-5 ">
+        <form>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">nombre </label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputPassword1" class="form-label">comentario</label>
+                <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</div>
+</body>
+
+</html>
